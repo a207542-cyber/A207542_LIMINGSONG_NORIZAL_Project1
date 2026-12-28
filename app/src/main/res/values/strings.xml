@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="app_name">FitTrack</string>
+    <string name="ring_desc">Fitness ring image</string>
+    <string name="step_graph_desc">Steps graph</string>
+    <string name="distance_graph_desc">Distance graph</string>
+    <string name="award_desc">Award icon</string>
+
+</resources>
